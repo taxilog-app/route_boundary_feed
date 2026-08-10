@@ -333,6 +333,18 @@
   ],
   "display": [
     {
+      "area": "akita",
+      "files": [
+        "choume_fill.geojson",
+        "machi_frame.geojson",
+        "ward_frame.geojson"
+      ],
+      "complete": true,
+      "bytes": 9182938,
+      "chome": 4375,
+      "machi": 3559
+    },
+    {
       "area": "amami",
       "files": [
         "choume_fill.geojson",
@@ -343,6 +355,18 @@
       "bytes": 1755130,
       "chome": 374,
       "machi": 313
+    },
+    {
+      "area": "aomori",
+      "files": [
+        "choume_fill.geojson",
+        "machi_frame.geojson",
+        "ward_frame.geojson"
+      ],
+      "complete": true,
+      "bytes": 10978024,
+      "chome": 4640,
+      "machi": 3646
     },
     {
       "area": "asahikawa",
@@ -381,6 +405,18 @@
       "machi": 1463
     },
     {
+      "area": "ehime",
+      "files": [
+        "choume_fill.geojson",
+        "machi_frame.geojson",
+        "ward_frame.geojson"
+      ],
+      "complete": true,
+      "bytes": 7897194,
+      "chome": 3148,
+      "machi": 1602
+    },
+    {
       "area": "fukui",
       "files": [
         "choume_fill.geojson",
@@ -415,6 +451,18 @@
       "bytes": 7592210,
       "chome": 3391,
       "machi": 1840
+    },
+    {
+      "area": "fukushima",
+      "files": [
+        "choume_fill.geojson",
+        "machi_frame.geojson",
+        "ward_frame.geojson"
+      ],
+      "complete": true,
+      "bytes": 16168277,
+      "chome": 6852,
+      "machi": 5988
     },
     {
       "area": "gifu",
@@ -489,6 +537,18 @@
       "machi": 775
     },
     {
+      "area": "hiroshima",
+      "files": [
+        "choume_fill.geojson",
+        "machi_frame.geojson",
+        "ward_frame.geojson"
+      ],
+      "complete": true,
+      "bytes": 8720540,
+      "chome": 2893,
+      "machi": 1561
+    },
+    {
       "area": "hiroshima_city",
       "files": [
         "choume_fill.geojson",
@@ -525,6 +585,42 @@
       "machi": 3372
     },
     {
+      "area": "ishikawa",
+      "files": [
+        "choume_fill.geojson",
+        "machi_frame.geojson",
+        "ward_frame.geojson"
+      ],
+      "complete": true,
+      "bytes": 7133550,
+      "chome": 3592,
+      "machi": 2782
+    },
+    {
+      "area": "iwate_a",
+      "files": [
+        "choume_fill.geojson",
+        "machi_frame.geojson",
+        "ward_frame.geojson"
+      ],
+      "complete": true,
+      "bytes": 1801183,
+      "chome": 1060,
+      "machi": 892
+    },
+    {
+      "area": "iwate_b",
+      "files": [
+        "choume_fill.geojson",
+        "machi_frame.geojson",
+        "ward_frame.geojson"
+      ],
+      "complete": true,
+      "bytes": 8854547,
+      "chome": 2976,
+      "machi": 2153
+    },
+    {
       "area": "izu",
       "files": [
         "choume_fill.geojson",
@@ -535,6 +631,18 @@
       "bytes": 1925908,
       "chome": 857,
       "machi": 594
+    },
+    {
+      "area": "kagawa",
+      "files": [
+        "choume_fill.geojson",
+        "machi_frame.geojson",
+        "ward_frame.geojson"
+      ],
+      "complete": true,
+      "bytes": 3021304,
+      "chome": 874,
+      "machi": 484
     },
     {
       "area": "kagoshima",
@@ -609,6 +717,30 @@
       "machi": 1774
     },
     {
+      "area": "kochi_city",
+      "files": [
+        "choume_fill.geojson",
+        "machi_frame.geojson",
+        "ward_frame.geojson"
+      ],
+      "complete": true,
+      "bytes": 1069540,
+      "chome": 578,
+      "machi": 429
+    },
+    {
+      "area": "kochi_gun",
+      "files": [
+        "choume_fill.geojson",
+        "machi_frame.geojson",
+        "ward_frame.geojson"
+      ],
+      "complete": true,
+      "bytes": 6361493,
+      "chome": 1723,
+      "machi": 1521
+    },
+    {
       "area": "kumamoto",
       "files": [
         "choume_fill.geojson",
@@ -669,6 +801,18 @@
       "machi": 2450
     },
     {
+      "area": "miyagi",
+      "files": [
+        "choume_fill.geojson",
+        "machi_frame.geojson",
+        "ward_frame.geojson"
+      ],
+      "complete": true,
+      "bytes": 10379532,
+      "chome": 4405,
+      "machi": 3295
+    },
+    {
       "area": "miyazaki",
       "files": [
         "choume_fill.geojson",
@@ -691,6 +835,30 @@
       "bytes": 2688495,
       "chome": 1188,
       "machi": 613
+    },
+    {
+      "area": "nagano_a",
+      "files": [
+        "choume_fill.geojson",
+        "machi_frame.geojson",
+        "ward_frame.geojson"
+      ],
+      "complete": true,
+      "bytes": 952882,
+      "chome": 452,
+      "machi": 321
+    },
+    {
+      "area": "nagano_b",
+      "files": [
+        "choume_fill.geojson",
+        "machi_frame.geojson",
+        "ward_frame.geojson"
+      ],
+      "complete": true,
+      "bytes": 9311362,
+      "chome": 3461,
+      "machi": 2719
     },
     {
       "area": "nagasaki",
@@ -751,6 +919,18 @@
       "bytes": 2298615,
       "chome": 2275,
       "machi": 1154
+    },
+    {
+      "area": "niigata_b",
+      "files": [
+        "choume_fill.geojson",
+        "machi_frame.geojson",
+        "ward_frame.geojson"
+      ],
+      "complete": true,
+      "bytes": 15941374,
+      "chome": 8072,
+      "machi": 5561
     },
     {
       "area": "obihiro",
@@ -933,6 +1113,30 @@
       "machi": 709
     },
     {
+      "area": "shimane_mainland",
+      "files": [
+        "choume_fill.geojson",
+        "machi_frame.geojson",
+        "ward_frame.geojson"
+      ],
+      "complete": true,
+      "bytes": 5004644,
+      "chome": 1570,
+      "machi": 746
+    },
+    {
+      "area": "shimane_oki",
+      "files": [
+        "choume_fill.geojson",
+        "machi_frame.geojson",
+        "ward_frame.geojson"
+      ],
+      "complete": true,
+      "bytes": 412049,
+      "chome": 140,
+      "machi": 53
+    },
+    {
       "area": "shizuoka",
       "files": [
         "choume_fill.geojson",
@@ -943,6 +1147,18 @@
       "bytes": 10988221,
       "chome": 5184,
       "machi": 3593
+    },
+    {
+      "area": "shodoshima",
+      "files": [
+        "choume_fill.geojson",
+        "machi_frame.geojson",
+        "ward_frame.geojson"
+      ],
+      "complete": true,
+      "bytes": 392683,
+      "chome": 102,
+      "machi": 44
     },
     {
       "area": "tama",
@@ -969,6 +1185,30 @@
       "machi": 1798
     },
     {
+      "area": "tokushima_city",
+      "files": [
+        "choume_fill.geojson",
+        "machi_frame.geojson",
+        "ward_frame.geojson"
+      ],
+      "complete": true,
+      "bytes": 2739024,
+      "chome": 1346,
+      "machi": 992
+    },
+    {
+      "area": "tokushima_gun",
+      "files": [
+        "choume_fill.geojson",
+        "machi_frame.geojson",
+        "ward_frame.geojson"
+      ],
+      "complete": true,
+      "bytes": 1465227,
+      "chome": 414,
+      "machi": 306
+    },
+    {
       "area": "tokyo23",
       "files": [
         "choume_fill.geojson",
@@ -981,6 +1221,30 @@
       "machi": 960
     },
     {
+      "area": "tottori",
+      "files": [
+        "choume_fill.geojson",
+        "machi_frame.geojson",
+        "ward_frame.geojson"
+      ],
+      "complete": true,
+      "bytes": 4381943,
+      "chome": 2501,
+      "machi": 2195
+    },
+    {
+      "area": "toyama",
+      "files": [
+        "choume_fill.geojson",
+        "machi_frame.geojson",
+        "ward_frame.geojson"
+      ],
+      "complete": true,
+      "bytes": 6323570,
+      "chome": 3791,
+      "machi": 3139
+    },
+    {
       "area": "wakayama",
       "files": [
         "choume_fill.geojson",
@@ -991,6 +1255,30 @@
       "bytes": 6340260,
       "chome": 2601,
       "machi": 1529
+    },
+    {
+      "area": "yamagata",
+      "files": [
+        "choume_fill.geojson",
+        "machi_frame.geojson",
+        "ward_frame.geojson"
+      ],
+      "complete": true,
+      "bytes": 11040400,
+      "chome": 4424,
+      "machi": 3640
+    },
+    {
+      "area": "yamaguchi",
+      "files": [
+        "choume_fill.geojson",
+        "machi_frame.geojson",
+        "ward_frame.geojson"
+      ],
+      "complete": true,
+      "bytes": 11983262,
+      "chome": 4290,
+      "machi": 2921
     },
     {
       "area": "yamanashi_a",
@@ -1085,197 +1373,197 @@
       "bureauKey": "tohoku",
       "district": "青森",
       "label": "青森地区（東北）",
-      "boundaryKey": null,
-      "filled": false
+      "boundaryKey": "aomori",
+      "filled": true
     },
     {
       "bureauKey": "tohoku",
       "district": "岩手（旧岩手県A地区）",
       "label": "岩手（旧岩手県A地区）地区（東北）",
-      "boundaryKey": null,
-      "filled": false
+      "boundaryKey": "iwate_a",
+      "filled": true
     },
     {
       "bureauKey": "tohoku",
       "district": "岩手（旧岩手県Ｂ地区）",
       "label": "岩手（旧岩手県Ｂ地区）地区（東北）",
-      "boundaryKey": null,
-      "filled": false
+      "boundaryKey": "iwate_b",
+      "filled": true
     },
     {
       "bureauKey": "tohoku",
       "district": "仙台",
       "label": "仙台地区（東北）",
-      "boundaryKey": null,
-      "filled": false
+      "boundaryKey": "sendai",
+      "filled": true
     },
     {
       "bureauKey": "tohoku",
       "district": "宮城",
       "label": "宮城地区（東北）",
-      "boundaryKey": null,
-      "filled": false
+      "boundaryKey": "miyagi",
+      "filled": true
     },
     {
       "bureauKey": "tohoku",
       "district": "秋田",
       "label": "秋田地区（東北）",
-      "boundaryKey": null,
-      "filled": false
+      "boundaryKey": "akita",
+      "filled": true
     },
     {
       "bureauKey": "tohoku",
       "district": "山形",
       "label": "山形地区（東北）",
-      "boundaryKey": null,
-      "filled": false
+      "boundaryKey": "yamagata",
+      "filled": true
     },
     {
       "bureauKey": "tohoku",
       "district": "福島",
       "label": "福島地区（東北）",
-      "boundaryKey": null,
-      "filled": false
+      "boundaryKey": "fukushima",
+      "filled": true
     },
     {
       "bureauKey": "hokushin",
       "district": "新潟（旧新潟県Ａ地区）",
       "label": "新潟（旧新潟県Ａ地区）地区（北陸信越）",
-      "boundaryKey": null,
-      "filled": false
+      "boundaryKey": "niigata_a",
+      "filled": true
     },
     {
       "bureauKey": "hokushin",
       "district": "新潟（旧新潟県Ｂ地区）",
       "label": "新潟（旧新潟県Ｂ地区）地区（北陸信越）",
-      "boundaryKey": null,
-      "filled": false
+      "boundaryKey": "niigata_b",
+      "filled": true
     },
     {
       "bureauKey": "hokushin",
       "district": "長野（旧長野県Ａ地区）",
       "label": "長野（旧長野県Ａ地区）地区（北陸信越）",
-      "boundaryKey": null,
-      "filled": false
+      "boundaryKey": "nagano_a",
+      "filled": true
     },
     {
       "bureauKey": "hokushin",
       "district": "長野（旧長野県Ｂ地区）",
       "label": "長野（旧長野県Ｂ地区）地区（北陸信越）",
-      "boundaryKey": null,
-      "filled": false
+      "boundaryKey": "nagano_b",
+      "filled": true
     },
     {
       "bureauKey": "hokushin",
       "district": "富山",
       "label": "富山地区（北陸信越）",
-      "boundaryKey": null,
-      "filled": false
+      "boundaryKey": "toyama",
+      "filled": true
     },
     {
       "bureauKey": "hokushin",
       "district": "石川",
       "label": "石川地区（北陸信越）",
-      "boundaryKey": null,
-      "filled": false
+      "boundaryKey": "ishikawa",
+      "filled": true
     },
     {
       "bureauKey": "chugoku",
       "district": "広島市域",
       "label": "広島市域地区（中国）",
-      "boundaryKey": null,
-      "filled": false
+      "boundaryKey": "hiroshima_city",
+      "filled": true
     },
     {
       "bureauKey": "chugoku",
       "district": "広島",
       "label": "広島地区（中国）",
-      "boundaryKey": null,
-      "filled": false
+      "boundaryKey": "hiroshima",
+      "filled": true
     },
     {
       "bureauKey": "chugoku",
       "district": "鳥取",
       "label": "鳥取地区（中国）",
-      "boundaryKey": null,
-      "filled": false
+      "boundaryKey": "tottori",
+      "filled": true
     },
     {
       "bureauKey": "chugoku",
       "district": "岡山",
       "label": "岡山地区（中国）",
-      "boundaryKey": null,
-      "filled": false
+      "boundaryKey": "okayama",
+      "filled": true
     },
     {
       "bureauKey": "chugoku",
       "district": "山口",
       "label": "山口地区（中国）",
-      "boundaryKey": null,
-      "filled": false
+      "boundaryKey": "yamaguchi",
+      "filled": true
     },
     {
       "bureauKey": "chugoku",
       "district": "旧島根県本土",
       "label": "旧島根県本土地区（中国）",
-      "boundaryKey": null,
-      "filled": false
+      "boundaryKey": "shimane_mainland",
+      "filled": true
     },
     {
       "bureauKey": "chugoku",
       "district": "旧島根県隠岐",
       "label": "旧島根県隠岐地区（中国）",
-      "boundaryKey": null,
-      "filled": false
+      "boundaryKey": "shimane_oki",
+      "filled": true
     },
     {
       "bureauKey": "shikoku",
       "district": "香川県香川",
       "label": "香川県香川地区（四国）",
-      "boundaryKey": null,
-      "filled": false
+      "boundaryKey": "kagawa",
+      "filled": true
     },
     {
       "bureauKey": "shikoku",
       "district": "香川県小豆島",
       "label": "香川県小豆島地区（四国）",
-      "boundaryKey": null,
-      "filled": false
+      "boundaryKey": "shodoshima",
+      "filled": true
     },
     {
       "bureauKey": "shikoku",
       "district": "徳島県市部",
       "label": "徳島県市部地区（四国）",
-      "boundaryKey": null,
-      "filled": false
+      "boundaryKey": "tokushima_city",
+      "filled": true
     },
     {
       "bureauKey": "shikoku",
       "district": "徳島県郡部",
       "label": "徳島県郡部地区（四国）",
-      "boundaryKey": null,
-      "filled": false
+      "boundaryKey": "tokushima_gun",
+      "filled": true
     },
     {
       "bureauKey": "shikoku",
       "district": "愛媛",
       "label": "愛媛地区（四国）",
-      "boundaryKey": null,
-      "filled": false
+      "boundaryKey": "ehime",
+      "filled": true
     },
     {
       "bureauKey": "shikoku",
       "district": "高知県郡部",
       "label": "高知県郡部地区（四国）",
-      "boundaryKey": null,
-      "filled": false
+      "boundaryKey": "kochi_gun",
+      "filled": true
     },
     {
       "bureauKey": "shikoku",
       "district": "高知県高知市域",
       "label": "高知県高知市域地区（四国）",
-      "boundaryKey": null,
-      "filled": false
+      "boundaryKey": "kochi_city",
+      "filled": true
     },
     {
       "bureauKey": "kyushu",
