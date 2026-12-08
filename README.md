@@ -11,7 +11,7 @@
 各フォルダに `choume_fill.geojson`（丁目・塗り）、`machi_frame.geojson`（町枠）、
 `ward_frame.geojson`（区市の外周）。
 
-ふりがな(`k`)の付与率は 福岡71.8% / 東京 / 大阪72.9% / 名古屋66.9%（元データの収録範囲による）。
+ふりがな(`k`)の付与率は 福岡98.5%（2026-12-09 糟屋郡7町を補完） / 東京 / 大阪72.9% / 名古屋66.9%（元データの収録範囲による）。
 郵便番号データの取得先は **https://www.post.japanpost.jp/service/search/zipcode/download/kogaki/zip/<県>.zip**
 （案内ページは旧 `/zipcode/dl/…` から新パスへリダイレクトする。zipへのリンクが相対パスなので
 旧パスを基準に組むと404になるだけで、ボット遮断ではない）。
